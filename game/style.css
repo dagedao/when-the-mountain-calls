@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0b0e14;color:#d8dee9;font-family:ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace}
+#app{max-width:1280px;margin:0 auto;padding:10px 14px 6px}
+header{text-align:center}
+h1{margin:2px 0 0;font-size:26px;letter-spacing:3px;color:#f2e8c9}
+h1 .peak{color:#7fb4c7}
+.sub{margin:2px 0 8px;color:#8fa3b8;font-size:13px;letter-spacing:1px}
+#stage{display:flex;gap:12px;align-items:stretch}
+#mapwrap{position:relative;flex:0 0 auto;background:#10141d;border:2px solid #33415c;border-radius:8px;padding:10px 12px}
+#map{margin:0;font-size:21px;line-height:1.14;letter-spacing:2.5px;white-space:pre}
+#overlay pre{font-size:13px;line-height:1.35;color:#c9d4e3}
+.c-player-danger{color:#ffe97a;font-weight:bold;background:#8c1d1d}
+#overlay{position:absolute;inset:0;background:rgba(8,10,16,.93);border-radius:8px;padding:22px 30px;overflow:auto}
+#overlay h2{color:#f2e8c9;letter-spacing:2px;margin:4px 0 10px;font-size:24px}
+#overlay p,#overlay li{font-size:15px;line-height:1.5;color:#c9d4e3}
+#overlay .big{font-size:19px;color:#f2e8c9}
+#overlay .warn{color:#e88}
+#overlay .good{color:#9d6}
+#overlay table{border-collapse:collapse;font-size:14px}
+#overlay td{padding:2px 14px 2px 0;color:#c9d4e3}
+#overlay td:first-child{color:#f2e8c9;white-space:nowrap}
+#panel{flex:1 1 auto;min-width:330px;display:flex;flex-direction:column;gap:8px}
+#status,#encounter,#log,#keys{background:#10141d;border:2px solid #33415c;border-radius:8px;padding:8px 12px;font-size:14px;line-height:1.45}
+#status .quest{color:#f2e8c9}
+#status .clue{color:#9fd8c9;font-style:italic}
+#status .gear{color:#e8c98a}
+#status .storm{color:#e88;font-weight:bold}
+.bar{display:inline-block;vertical-align:middle}
+.hp{color:#e66}.warm{color:#fa6}.stam{color:#6cf}
+#encounter{border-color:#7a4a2b;background:#171208}
+#encounter h3{margin:0 0 4px;font-size:15px;letter-spacing:1px;color:#f0b26b}
+#encounter .intent{color:#e88}
+#encounter .choice{color:#c9d4e3}
+#encounter .choice b{color:#9fd8c9}
+#log{flex:1 1 auto;min-height:120px;color:#aebdd0}
+#log div:last-child{color:#f2e8c9}
+#keys{color:#8fa3b8;font-size:12.5px}
+#keys b{color:#d8dee9}
+footer{text-align:center;color:#67788c;font-size:12.5px;padding:8px 0 4px}
+.c-player{color:#ffe97a;font-weight:bold}
+.c-wolf{color:#c9a}.c-leopard{color:#fc6}.c-bandit{color:#e88}.c-wraith{color:#9cf}
+.c-marmot{color:#ca8}.c-sentinel{color:#bbb}.c-beast{color:#f66;font-weight:bold}
+.c-tree{color:#4a7}.c-rock{color:#778}.c-ice{color:#adf}.c-water{color:#48c}
+.c-fire{color:#fa3;font-weight:bold}.c-gate{color:#ff9;font-weight:bold}
+.c-gear{color:#fd6;font-weight:bold}.c-quest{color:#f9f;font-weight:bold}
+.c-high{color:#bca}.c-scree{color:#998}.c-bridge{color:#a86}.c-wall{color:#54657e}
+.c-floor{color:#4a5872}.c-snow{color:#dfe9f5}.c-danger{color:#f44;font-weight:bold}
+.c-dim{color:#2c3547}

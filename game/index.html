@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <h1><span class="peak">/&#92;</span> WHEN THE MOUNTAIN CALLS <span class="peak">/&#92;</span></h1>
+    <p class="sub">an original ASCII roguelike &middot; nine regions &middot; one quest &middot; the way back is not the way up</p>
+  </header>
+  <section id="stage">
+    <div id="mapwrap"><pre id="map" aria-label="ASCII map of the mountain pass"></pre>
+      <div id="overlay" hidden></div>
+    </div>
+    <aside id="panel">
+      <div id="status"></div>
+      <div id="encounter"></div>
+      <div id="log"></div>
+      <div id="keys"></div>
+    </aside>
+  </section>
+  <footer>All ASCII art, text and code are original to this entry &mdash; no external assets, fonts or libraries. Death ends the run. Press <b>?</b> for help, <b>M</b> for the pass map.</footer>
+</main>
+<script src="src/rng.js"></script>
+<script src="src/data.js"></script>
+<script src="src/world.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/render.js"></script>
+</body>
+</html>
